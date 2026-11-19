@@ -100,7 +100,7 @@ export const weddingData = {
     {
       year: "2023",
       title: "Il nostro primo incontro",
-      description: "Uno sguardo distratto in un pomeriggio di fine primavera e una conversazione durata ore."
+      description: "Un soleggiato mezzogiorno di gennaio e una piacevole conversazione, assolutamente da ripetere!"
     },
     {
       year: "2024",

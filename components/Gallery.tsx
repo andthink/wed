@@ -5,6 +5,8 @@ import Image from "next/image";
 import { galleryData } from "@/data/gallery";
 import { SectionHeading } from "./SectionHeading";
 import { Lightbox } from "./Lightbox";
+import { Button } from "./Button";
+import { Camera } from "lucide-react";
 
 export const Gallery: React.FC = () => {
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
@@ -52,6 +54,16 @@ export const Gallery: React.FC = () => {
               </div>
             );
           })}
+        </div>
+
+        <div className="mt-14 flex flex-col items-center text-center">
+          <p className="mb-5 max-w-xl font-serif text-xl font-light text-[#8F8578]">
+            Hai scattato qualche ricordo durante il matrimonio? Aggiungilo al nostro album.
+          </p>
+          <Button asAnchor href="/foto" size="lg">
+            <Camera className="mr-2 h-4 w-4" />
+            Condividi le tue foto
+          </Button>
         </div>
       </div>
 
