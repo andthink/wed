@@ -13,83 +13,187 @@ export const galleryData = {
   images: [
     {
       id: "gallery-1",
-      src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85",
-      alt: "Scorcio della natura e del parco al tramonto",
-      caption: "L'atmosfera incantata di Villa Toscanini",
-      category: "lake",
-      aspectRatio: "wide"
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/andreaEfrancesca.webp",
+      alt: "Ritratto in studio di Andrea e Francesca abbracciati su sfondo nero",
+      caption: "Un abbraccio e i nostri sorrisi più sinceri",
+      category: "portrait",
+      aspectRatio: "tall"
     },
     {
       id: "gallery-2",
-      src: "/images/moher.png",
-      alt: "Una passeggiata a picco sull'oceano",
-      caption: "Una passeggiata a picco sull'oceano",
-      category: "portrait",
-      aspectRatio: "tall"
-    },
-    {
-      id: "gallery-3",
-      src: "https://images.unsplash.com/photo-1544077960-604201fe74bc?auto=format&fit=crop&w=1200&q=85",
-      alt: "Dettaglio floreale e composizione botanica",
-      caption: "Dettagli delicati e toni primaverili",
-      category: "detail",
-      aspectRatio: "square"
-    },
-    {
-      id: "gallery-4",
-      src: "https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1200&q=85",
-      alt: "Architettura storica di Villa Toscanini",
-      caption: "L'eleganza senza tempo della villa",
-      category: "architecture",
-      aspectRatio: "tall"
-    },
-    {
-      id: "gallery-5",
-      src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=85",
-      alt: "Passeggiata romantica nel viale alberato",
-      caption: "Passeggiando tra i viali secolari",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/andreaefrancescainbiancoenero.webp",
+      alt: "Ritratto intimo in bianco e nero di Andrea e Francesca fronte contro fronte",
+      caption: "Complicità ed emozione in bianco e nero",
       category: "portrait",
       aspectRatio: "wide"
     },
     {
-      id: "gallery-6",
-      src: "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1200&q=85",
-      alt: "Brindisi con calici di champagne al tramonto",
-      caption: "Celebrare i momenti speciali insieme",
+      id: "gallery-3",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/ciliegi.webp",
+      alt: "Selfie di Andrea e Francesca davanti a rami di ciliegio in fiore su sfondo rosa",
+      caption: "Tra i fiori di ciliegio e sfumature primaverili",
       category: "detail",
+      aspectRatio: "wide"
+    },
+    {
+      id: "gallery-4",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/cinqueterre.webp",
+      alt: "Selfie di Andrea e Francesca alle Cinque Terre con le tipiche case colorate sul mare",
+      caption: "Colori e brezza marina alle Cinque Terre",
+      category: "travel",
+      aspectRatio: "wide"
+    },
+    {
+      id: "gallery-5",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/corsofoto.webp",
+      alt: "Selfie al sole di Andrea e Francesca nel parco tra i grattacieli moderni",
+      caption: "Luci del mattino e sorrisi in città",
+      category: "portrait",
       aspectRatio: "square"
     },
     {
+      id: "gallery-6",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/costarubata.webp",
+      alt: "Foto ricordo di Andrea e Francesca a bordo di una nave Costa Crociere",
+      caption: "Pronti a salpare verso nuove avventure",
+      category: "travel",
+      aspectRatio: "wide"
+    },
+    {
       id: "gallery-7",
-      src: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=85",
-      alt: "Dettaglio architettonico e natura",
-      caption: "Scorci suggestivi a Ripalta Guerina",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/dublino.webp",
+      alt: "Selfie in bicicletta di Andrea e Francesca con il casco per le strade di Dublino",
+      caption: "Esplorando Dublino su due ruote",
       category: "travel",
       aspectRatio: "tall"
     },
     {
       id: "gallery-8",
-      src: "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=85",
-      alt: "Tavolo allestito con stile sartoriale",
-      caption: "L'arte dell'accoglienza e della raffinatezza",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/fioriebenzo.webp",
+      alt: "Andrea e Francesca in un campo di tulipani insieme al loro carlino Benzo",
+      caption: "Una giornata tra i tulipani insieme a Benzo",
       category: "detail",
-      aspectRatio: "wide"
+      aspectRatio: "tall"
     },
     {
       id: "gallery-9",
-      src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1200&q=85",
-      alt: "Coppia con vista sul giardino",
-      caption: "Sguardi verso il futuro",
-      category: "portrait",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/gigantienani.webp",
+      alt: "Andrea e Francesca nella stanza delle prospettive al Museo delle Illusioni",
+      caption: "Giochi di prospettiva al Museo delle Illusioni",
+      category: "architecture",
       aspectRatio: "square"
     },
     {
       id: "gallery-10",
-      src: "https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1200&q=85",
-      alt: "Giardino illuminato al crepuscolo",
-      caption: "La magica atmosfera della sera in villa",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/guinneslake.webp",
+      alt: "Selfie di Andrea e Francesca con vista panoramica sul Guinness Lake in Irlanda",
+      caption: "Sguardi sull'infinito al Guinness Lake, Irlanda",
+      category: "lake",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-11",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/img_6992.webp",
+      alt: "Selfie di Andrea e Francesca sulla spiaggia al tramonto",
+      caption: "Tramonto dorato in riva al mare",
+      category: "travel",
+      aspectRatio: "wide"
+    },
+    {
+      id: "gallery-12",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/img_9253.webp",
+      alt: "Selfie di Andrea e Francesca a un concerto con il pubblico illuminato sullo sfondo",
+      caption: "Mille luci e musica dal vivo insieme",
+      category: "portrait",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-13",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/inclinazioni.webp",
+      alt: "Andrea e Francesca nella stanza inclinata del Museo delle Illusioni",
+      caption: "Sfidando la gravità al Museo delle Illusioni",
+      category: "architecture",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-14",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/love.webp",
+      alt: "Selfie di Andrea e Francesca abbracciati davanti alla scritta luminosa LOVE",
+      caption: "Un abbraccio sotto le luci di LOVE",
+      category: "portrait",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-15",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/mongolfiera.webp",
+      alt: "Selfie di Andrea e Francesca su un prato con mongolfiere colorate sullo sfondo",
+      caption: "Pronti a spiccare il volo tra le mongolfiere",
+      category: "travel",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-16",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/morso.webp",
+      alt: "Scatto giocoso di Andrea e Francesca in spiaggia davanti al mare",
+      caption: "Attimi di spensieratezza e risate al mare",
+      category: "portrait",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-17",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/phon.webp",
+      alt: "Momento divertente in casa mentre Francesca asciuga i capelli ad Andrea con il phon",
+      caption: "Piccoli gesti quotidiani e tanta ironia",
+      category: "detail",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-18",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/polaroid.webp",
+      alt: "Foto stile Polaroid di Andrea e Francesca imbacuccati sotto un grattacielo",
+      caption: "Istantanea d'inverno in città",
+      category: "portrait",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-19",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/polaroid2.webp",
+      alt: "Foto stile Polaroid di Andrea e Francesca sorridenti in auto",
+      caption: "In viaggio insieme, un chilometro dopo l'altro",
+      category: "travel",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-20",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/portovenere.webp",
+      alt: "Andrea e Francesca abbracciati sotto il colonnato della chiesa di San Pietro a Portovenere con vista sul mare",
+      caption: "Tra gli archi sul mare di Portovenere",
       category: "architecture",
       aspectRatio: "wide"
+    },
+    {
+      id: "gallery-21",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/sea.webp",
+      alt: "Selfie di Andrea e Francesca abbracciati davanti al mare al tramonto",
+      caption: "Brezza marina e colori del tramonto sul mare",
+      category: "portrait",
+      aspectRatio: "tall"
+    },
+    {
+      id: "gallery-22",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/toscana.webp",
+      alt: "Selfie di Andrea e Francesca in piscina al tramonto con un ulivo sullo sfondo in Toscana",
+      caption: "Tramonto tra gli ulivi in Toscana",
+      category: "travel",
+      aspectRatio: "wide"
+    },
+    {
+      id: "gallery-23",
+      src: "https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/u2.webp",
+      alt: "Selfie di Andrea e Francesca a Dublino davanti al murale dedicato agli U2",
+      caption: "Sulle note degli U2 per le vie di Dublino",
+      category: "travel",
+      aspectRatio: "tall"
     }
   ] as GalleryImage[]
 };

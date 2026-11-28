@@ -10,7 +10,7 @@ export const Hero: React.FC = () => {
     <section className="relative w-full h-screen min-h-[650px] flex items-center justify-center overflow-hidden">
       {/* Background Image */}
       <Image
-        src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=90"
+        src="https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/andreaefrancescainbiancoenero.webp"
         alt={weddingData.images.hero}
         fill
         priority

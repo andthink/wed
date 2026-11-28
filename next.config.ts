@@ -14,6 +14,11 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: "plus.unsplash.com",
       },
+      {
+        protocol: "https",
+        hostname: "pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev",
+        pathname: "/images/**",
+      },
     ],
   },
 };
