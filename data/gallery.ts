@@ -177,7 +177,7 @@ export const galleryData = {
       alt: "Selfie di Andrea e Francesca abbracciati davanti al mare al tramonto",
       caption: "Brezza marina e colori del tramonto sul mare",
       category: "portrait",
-      aspectRatio: "tall"
+      aspectRatio: "wide"
     },
     {
       id: "gallery-22",

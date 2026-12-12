@@ -5,9 +5,9 @@ import { Invitation } from "@/components/Invitation";
 import { Story } from "@/components/Story";
 import { Wedding } from "@/components/Wedding";
 import { Schedule } from "@/components/Schedule";
+import { Countdown } from "@/components/Countdown";
 import { Location } from "@/components/Location";
 import { Travel } from "@/components/Travel";
-import { DressCode } from "@/components/DressCode";
 import { RSVP } from "@/components/RSVP";
 import { FAQ } from "@/components/FAQ";
 import { Registry } from "@/components/Registry";
@@ -25,9 +25,9 @@ export default function Home() {
       <Story />
       <Wedding />
       <Schedule />
+      <Countdown />
       <Location />
       <Travel />
-      <DressCode />
       <RSVP />
       <FAQ />
       <Registry />

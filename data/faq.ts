@@ -16,7 +16,7 @@ export const faqData = {
     {
       id: "faq-2",
       question: "Come dovrei vestirmi?",
-      answer: "L'abbigliamento richiesto è elegante, con un tocco primaverile. Consigliamo scarpe comode per i camminamenti nei giardini e nel parco della villa."
+      answer: "Elegante, con un tocco primaverile :-). Consigliamo scarpe comode per i camminamenti nei giardini e nel parco della villa."
     },
     {
       id: "faq-3",
@@ -25,23 +25,8 @@ export const faqData = {
     },
     {
       id: "faq-4",
-      question: "Sarà disponibile una navetta?",
-      answer: "Sì, un servizio navetta collegherà le strutture ricettive convenzionate a Crema e dintorni (Relais Ponte di Rialto, Grand Hotel San Martin, Boutique Hotel Casa dei Tigli) con Villa Toscanini sia per l'andata che per il rientro."
-    },
-    {
-      id: "faq-5",
-      question: "Posso portare un accompagnatore?",
-      answer: "Le informazioni relative ai posti riservati e agli accompagnatori sono indicate direttamente nel vostro invito personale."
-    },
-    {
-      id: "faq-6",
       question: "I bambini sono invitati?",
-      answer: "Assolutamente sì, i bambini sono i benvenuti! Saremo felici di averli con noi e sarà previsto un servizio dedicato con menù speciale e animazione durante la giornata."
-    },
-    {
-      id: "faq-7",
-      question: "È possibile scattare fotografie durante la cerimonia?",
-      answer: "Vi chiediamo gentilmente di vivere appieno il momento della cerimonia senza schermi, seguendo le indicazioni dei nostri fotografi ufficiali. Durante il ricevimento sarete liberi di scattare e condividere tutti i ricordi che volete!"
+      answer: "Assolutamente sì, i bambini sono i benvenuti! Saremo felici di averli con noi e sarà previsto un servizio dedicato con menù speciale."
     }
   ] as FAQItem[]
 };

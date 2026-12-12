@@ -10,6 +10,7 @@ const NAV_LINKS = [
   { href: "#story", label: weddingData.nav.story },
   { href: "#wedding", label: weddingData.nav.wedding },
   { href: "#schedule", label: weddingData.nav.schedule },
+  { href: "#countdown", label: weddingData.nav.countdown },
   { href: "#location", label: weddingData.nav.location },
   { href: "#rsvp", label: weddingData.nav.rsvp },
 ];
