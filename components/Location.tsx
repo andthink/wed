@@ -26,14 +26,6 @@ export const Location: React.FC = () => {
               className="object-cover transition-transform duration-700 hover:scale-105"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#292724]/60 via-transparent to-transparent" />
-            <div className="absolute bottom-6 left-6 right-6 text-white">
-              <span className="text-xs uppercase tracking-[0.25em] text-[#C8B79C]">
-                {weddingData.locationRegion}
-              </span>
-              <h3 className="font-serif text-2xl sm:text-3xl font-light mt-1">
-                {weddingData.locationName}
-              </h3>
-            </div>
           </div>
 
           {/* Interactive Address & Maps Card */}
