@@ -5,6 +5,8 @@ export interface GalleryImage {
   caption: string;
   category: "lake" | "portrait" | "architecture" | "detail" | "travel";
   aspectRatio: "square" | "tall" | "wide";
+  /** CSS object-position, e.g. "center top" or "50% 20%" */
+  objectPosition?: string;
 }
 
 export const galleryData = {
@@ -17,7 +19,8 @@ export const galleryData = {
       alt: "Ritratto in studio di Andrea e Francesca abbracciati su sfondo nero",
       caption: "Un abbraccio e i nostri sorrisi più sinceri",
       category: "portrait",
-      aspectRatio: "tall"
+      aspectRatio: "tall",
+      objectPosition: "50% 25%"
     },
     {
       id: "gallery-2",
@@ -177,7 +180,9 @@ export const galleryData = {
       alt: "Selfie di Andrea e Francesca abbracciati davanti al mare al tramonto",
       caption: "Brezza marina e colori del tramonto sul mare",
       category: "portrait",
-      aspectRatio: "wide"
+      aspectRatio: "wide",
+      objectPosition: "50% 75%"   
+	    
     },
     {
       id: "gallery-22",

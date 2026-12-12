@@ -8,6 +8,7 @@ export interface ScheduleItem {
   time: string;
   title: string;
   subtitle?: string;
+  subtitleHref?: string;
 }
 
 const brideName = "Francesca";
@@ -147,7 +148,7 @@ export const weddingData = {
     { time: "19:30", title: "Cena", subtitle: "Banchetto imperiale sotto i salici" },
     { time: "21:00", title: "Ludos", subtitle: "Dai il meglio di te per un ricordo" },
     { time: "21:30", title: "Taglio della torta e brindisi", subtitle: "Un momento di gioia insieme" },
-    { time: "22:00", title: "Musica Ragazzi", subtitle: "Jazz Rain" }
+    { time: "22:00", title: "Musica Ragazzi", subtitle: "Jazz Rain", subtitleHref: "https://www.instagram.com/jazzrain.weddingmusic/" }
   ] as ScheduleItem[],
 
   locationLabel: "LA LOCATION",

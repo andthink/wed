@@ -18,7 +18,7 @@ export const Story: React.FC = () => {
           <div className="lg:col-span-5 relative">
             <div className="relative aspect-[3/4] w-full rounded-sm overflow-hidden shadow-lg border border-[#E8E0D4]">
               <Image
-                src="/images/moher.png"
+                src="https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/moher.webp"
                 alt={weddingData.images.story}
                 fill
                 sizes="(max-width: 1023px) calc(100vw - 48px), (max-width: 1327px) calc(41.667vw - 57.333px), 496px"

@@ -20,7 +20,7 @@ export const Location: React.FC = () => {
           {/* Main Visual Image */}
           <div className="lg:col-span-8 relative min-h-[380px] sm:min-h-[460px] rounded-sm overflow-hidden shadow-md">
             <Image
-              src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1600&q=85"
+              src="https://pub-3395ce5dbe9c42d7929139feee59b61a.r2.dev/images/toscanini.webp?auto=format&fit=crop&w=1600&q=85"
               alt={weddingData.images.location}
               fill
               className="object-cover transition-transform duration-700 hover:scale-105"

@@ -42,7 +42,11 @@ export const Schedule: React.FC = () => {
                     </h3>
                     {item.subtitle && (
                       <p className="text-xs text-[#8F8578] uppercase tracking-wider font-light mt-1">
-                        {item.subtitle}
+                        {item.subtitleHref ? (
+                          <a href={item.subtitleHref} target="_blank" rel="noopener noreferrer" className="underline hover:no-underline">
+                            {item.subtitle}
+                          </a>
+                        ) : item.subtitle}
                       </p>
                     )}
                   </div>

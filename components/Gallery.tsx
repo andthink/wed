@@ -42,6 +42,7 @@ export const Gallery: React.FC = () => {
                   src={image.src}
                   alt={image.alt}
                   fill
+                  style={{ objectPosition: image.objectPosition }}
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
 
